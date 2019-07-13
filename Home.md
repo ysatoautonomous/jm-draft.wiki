@@ -7,6 +7,7 @@ Linux Japanese Manual Draft
 [pidstat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man1/pidstat.1.html)
 [sadf(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man1/sadf.1.html)
 [sar(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man1/sar.1.html)
+[tapestat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man1/tapestat.1.html)
 
 [sysstat(5)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man5/sysstat.5.html)
 
