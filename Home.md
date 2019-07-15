@@ -1,6 +1,7 @@
 Linux Japanese Manual Draft 
 ## iproute2
 ### iproute2-5.1.0
+[ifcfg(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ifcfg.8.html)
 [ip(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ip.8.html)
 [ss(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ss.8.html)
 
