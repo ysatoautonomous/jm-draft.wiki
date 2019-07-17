@@ -5,6 +5,7 @@ Linux Japanese Manual Draft
 [ifstat(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ifstat.8.html)
 [ip(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ip.8.html)
 [ss(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ss.8.html)
+[rtacct(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/rtacct.8.html)
 
 ## sysstat
 ### sysstat-12.0.5
