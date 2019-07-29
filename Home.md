@@ -46,3 +46,4 @@ Linux Japanese Manual Draft
 [look(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/look.1.html)
 [mcookie(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/mcookie.1.html)
 [mesg(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/mesg.1.html)
+[more(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/more.1.html)
