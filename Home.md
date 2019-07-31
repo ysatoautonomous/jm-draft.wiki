@@ -56,3 +56,4 @@ Linux Japanese Manual Draft
 [scriptreplay(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/scriptreplay.1.html)
 [setterm(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/setterm.1.html)
 [ul(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/ul.1.html)
+[wall(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/wall.1.html)
