@@ -53,3 +53,4 @@ Linux Japanese Manual Draft
 [rename(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/rename.1.html)
 [rev(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/rev.1.html)
 [script(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/script.1.html)
+[scriptreplay(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/scriptreplay.1.html)
