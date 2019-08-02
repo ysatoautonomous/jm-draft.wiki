@@ -58,3 +58,5 @@ Linux Japanese Manual Draft
 [ul(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/ul.1.html)
 [wall(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/wall.1.html)
 [whereis(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/whereis.1.html)
+
+[fstab(5)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man5/fstab.5.html)
