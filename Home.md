@@ -62,3 +62,4 @@ Linux Japanese Manual Draft
 [fstab(5)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man5/fstab.5.html)
 
 [agetty(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/agetty.8.html)
+[blockdev(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/blockdev.8.html)
