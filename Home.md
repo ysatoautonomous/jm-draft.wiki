@@ -67,3 +67,4 @@ Linux Japanese Manual Draft
 [ctrlaltdel(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/ctrlaltdel.8.html)
 [fdformat(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdformat.8.html)
 [fdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdisk.8.html)
+[fsck.minix(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fsck.minix.8.html)
