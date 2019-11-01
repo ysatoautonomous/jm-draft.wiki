@@ -64,3 +64,6 @@ Linux Japanese Manual Draft
 [agetty(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/agetty.8.html)
 [blockdev(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/blockdev.8.html)
 [cfdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/cfdisk.8.html)
+[ctrlaltdel(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/ctrlaltdel.8.html)
+[fdformat(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdformat.8.html)
+[fdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdisk.8.html)
