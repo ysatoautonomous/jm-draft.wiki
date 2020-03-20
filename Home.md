@@ -27,6 +27,21 @@ Linux Japanese Manual Draft
 [sa2(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man8/sa2.8.html)
 [sadc(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man8/sadc.8.html)
 
+### sysstat-12.2.0
+[cifsiostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man1/cifsiostat.1.html)
+[iostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man1/iostat.1.html)
+[mpstat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man1/mpstat.1.html)
+[pidstat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man1/pidstat.1.html)
+[sadf(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man1/sadf.1.html)
+[sar(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man1/sar.1.html)
+[tapestat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man1/tapestat.1.html)
+
+[sysstat(5)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man5/sysstat.5.html)
+
+[sa1(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man8/sa1.8.html)
+[sa2(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man8/sa2.8.html)
+[sadc(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man8/sadc.8.html)
+
 ## util-linux
 ### util-linux-2.34
 [cal(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/cal.1.html)
