@@ -85,3 +85,4 @@ Linux Japanese Manual Draft
 [fsck.minix(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fsck.minix.8.html)
 [hwclock(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/hwclock.8.html)
 [isosize(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/isosize.8.html)
+[losetup(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/losetup.8.html)
