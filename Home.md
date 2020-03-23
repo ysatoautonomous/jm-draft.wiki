@@ -89,3 +89,4 @@ Linux Japanese Manual Draft
 [mkfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkfs.8.html)
 [mkfs.bfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkfs.bfs.8.html)
 [mkfs.minix(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkfs.minix.8.html)
+[mkswap(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkswap.8.html)
