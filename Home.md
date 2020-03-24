@@ -1,6 +1,6 @@
 Linux Japanese Manual Draft 
 
-[JM Project](http://linuxjm.osdn.jp) に投稿する man ページの翻訳のドラフト
+[JM Project](http://linuxjm.osdn.jp) に投稿するマニュアルの日本語版のドラフト
 
 ## iproute2
 ### iproute2-5.1.0
