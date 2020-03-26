@@ -6,6 +6,7 @@ Linux Japanese Manual Draft
 ### e2fsprogs-1.42.1
 
 [chattr(1)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man1/chattr.1.html)
+
 [libblkid(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/libblkid.3.html)
 [uuid(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid.3.html)
 [uuid_clear(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_clear.3.html)
@@ -13,11 +14,13 @@ Linux Japanese Manual Draft
 [uuid_copy(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_copy.3.html)
 [uuid_generate(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_generate.3.html)
 [uuid_is_null(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_is_null.3.html)
-[uuid_parse(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_parse.3.htm]l
+[uuid_parse(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_parse.3.html)
 [uuid_time(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_time.3.html)
 [uuid_unparse(3)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man3/uuid_unparse.3.html)
+
 [e2fsck.conf(5)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man5/e2fsck.conf.5.html)
 [mke2fs.conf(5)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man5/mke2fs.conf.5.html)
+
 [debugfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man8/debugfs.8.html)
 [e2freefrag(8)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man8/e2freefrag.8.html)
 [e2fsck(8)](https://ysatoautonomous.github.io/jm-draft/man2html/e2fsprogs/e2fsprogs-1.42.1/draft/man8/e2fsck.8.html)
