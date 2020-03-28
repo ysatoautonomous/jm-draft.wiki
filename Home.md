@@ -38,6 +38,22 @@ Linux Japanese Manual Draft
 [rtacct(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/rtacct.8.html)
 
 ## sysstat
+### sysstat-11.7.3 (CentOS 8)
+[cifsiostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/cifsiostat.1.html)
+[iostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/iostat.1.html)
+[mpstat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/mpstat.1.html)
+[pidstat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/pidstat.1.html)
+[sadf(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/sadf.1.html)
+[sar(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/sar.1.html)
+[tapestat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/tapestat.1.html)
+
+[sysstat(5)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man5/sysstat.5.html)
+
+[sa1(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man8/sa1.8.html)
+[sa2(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man8/sa2.8.html)
+[sadc(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man8/sadc.8.html)
+
+
 ### sysstat-12.0.5
 [cifsiostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man1/cifsiostat.1.html)
 [iostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.0.5/draft/man1/iostat.1.html)
