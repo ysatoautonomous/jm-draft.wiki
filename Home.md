@@ -136,3 +136,4 @@ Linux Japanese Manual Draft
 [pivot_root(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/pivot_root.8.html)
 [raw(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/raw.8.html)
 [sfdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/sfdisk.8.html)
+[swapon(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/swapon.8.html)
