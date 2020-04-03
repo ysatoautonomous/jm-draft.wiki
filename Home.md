@@ -138,3 +138,4 @@ Linux Japanese Manual Draft
 [sfdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/sfdisk.8.html)
 [swapon(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/swapon.8.html)
 [tunelp(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/tunelp.8.html)
+[umount(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/umount.8.html)
