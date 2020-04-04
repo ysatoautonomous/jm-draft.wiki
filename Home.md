@@ -95,6 +95,7 @@ Linux Japanese Manual Draft
 [colcrt(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/colcrt.1.html)
 [colrm(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/colrm.1.html)
 [column(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/column.1.html)
+[dmesg(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/dmesg.1.html)
 [flock(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/flock.1.html)
 [getopt(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/getopt.1.html)
 [hexdump(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/hexdump.1.html)
