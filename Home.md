@@ -40,8 +40,8 @@ Linux Japanese Manual Draft
 
 ## sysstat
 ### sysstat-11.7.3
-#### 収録ディストリビューション
-CentOS 8
+#### 対応ディストリビューション
+* CentOS 8
 
 #### マニュアルのリンク一覧
 [cifsiostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-11.7.3/draft/man1/cifsiostat.1.html)
