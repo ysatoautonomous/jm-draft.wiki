@@ -95,6 +95,15 @@ CentOS 8
 ### util-linux-2.34
 #### 更新履歴
 
+* 2020/04/11: lscpu(1), lsipc(1), lslogins(1), lsmem(1), mountpoint(1) を追加。
+* 2020/04/10: ipcmk(1), ipcrm(1), ipcs(1), login(1) を追加。
+* 2020/04/09: ionice(1) を追加。
+* 2020/04/08: hardlink(1) を追加。
+* 2020/04/07: fincore(1) を追加。
+* 2020/04/05: chrt(1), dmesg(1), eject(1), fallocate(1) を追加。
+* 2020/04/04: tunelp(8), umount(8), vipw(8), choom(1) を追加。
+* 2020/04/03: sfdisk(8), swapon(8) を追加。
+
 #### マニュアルのリンク一覧
 [cal(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/cal.1.html)
 [chfn(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/chfn.1.html)
