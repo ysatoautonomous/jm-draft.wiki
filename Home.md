@@ -4,7 +4,7 @@ Linux Japanese Manual Draft
 
 ## 更新履歴
 
-* 2020/04/12: util-linux-2.34 nsenter(1), prlimit(1), renice(1) を追加。
+* 2020/04/12: util-linux-2.34 nsenter(1), prlimit(1), renice(1), runuser(1) を追加。
 * 2020/04/11: util-linux-2.34 lscpu(1), lsipc(1), lslogins(1), lsmem(1), mountpoint(1) を追加。
 * 2020/04/10: util-linux-2.34 ipcmk(1), ipcrm(1), ipcs(1), login(1) を追加。
 * 2020/04/09: util-linux-2.34 ionice(1) を追加。
@@ -150,6 +150,7 @@ Linux Japanese Manual Draft
 [rename(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/rename.1.html)
 [renice(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/renice.1.html)
 [rev(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/rev.1.html)
+[runuser(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/runuser.1.html)
 [script(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/script.1.html)
 [scriptreplay(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/scriptreplay.1.html)
 [setterm(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/setterm.1.html)
