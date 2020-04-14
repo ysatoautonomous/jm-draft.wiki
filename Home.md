@@ -4,6 +4,7 @@ Linux Japanese Manual Draft
 
 ## 更新履歴
 
+* 2020/04/15: util-linux-2.34 unshare(1) を追加。
 * 2020/04/14: util-linux-2.34 su(1), taskset(1) を追加。
 * 2020/04/13: util-linux-2.34 setpriv(1), sedsid(1) を追加。
 * 2020/04/12: util-linux-2.34 nsenter(1), prlimit(1), renice(1), runuser(1) を追加。
@@ -161,6 +162,7 @@ Linux Japanese Manual Draft
 [su(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/su.1.html)
 [taskset(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/taskset.1.html)
 [ul(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/ul.1.html)
+[unshare(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/unshare.1.html)
 [wall(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/wall.1.html)
 [whereis(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/whereis.1.html)
 
