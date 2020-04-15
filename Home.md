@@ -4,7 +4,7 @@ Linux Japanese Manual Draft
 
 ## 更新履歴
 
-* 2020/04/15: util-linux-2.34 unshare(1), utmpdump(1) を追加。
+* 2020/04/15: util-linux-2.34 unshare(1), utmpdump(1), uuidgen(1) を追加。
 * 2020/04/14: util-linux-2.34 su(1), taskset(1) を追加。
 * 2020/04/13: util-linux-2.34 setpriv(1), sedsid(1) を追加。
 * 2020/04/12: util-linux-2.34 nsenter(1), prlimit(1), renice(1), runuser(1) を追加。
@@ -164,6 +164,7 @@ Linux Japanese Manual Draft
 [ul(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/ul.1.html)
 [unshare(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/unshare.1.html)
 [utmpdump(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/utmpdump.1.html)
+[uuidgen(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/uuidgen.1.html)
 [wall(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/wall.1.html)
 [whereis(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/whereis.1.html)
 [write(1)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man1/write.1.html)
