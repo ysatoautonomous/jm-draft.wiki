@@ -4,6 +4,7 @@ Linux Japanese Manual Draft
 
 ## 更新履歴
 
+* 2020/04/19: util-linux-2.34 findfs(8) を追加。
 * 2020/04/18: util-linux-2.34 blkid(8), blkzone(8), chcpu(8), chmem(8), delpart(8) を追加。
 * 2020/04/16: util-linux-2.34 addpart(8), blkdiscard(8) を追加。
 * 2020/04/15: util-linux-2.34 unshare(1), utmpdump(1), uuidgen(1), uuidparse(1) を追加。
@@ -189,6 +190,7 @@ Linux Japanese Manual Draft
 [delpart(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/delpart.8.html)
 [fdformat(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdformat.8.html)
 [fdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdisk.8.html)
+[findfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/findfs.8.html)
 [fsck.minix(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fsck.minix.8.html)
 [hwclock(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/hwclock.8.html)
 [isosize(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/isosize.8.html)
