@@ -1,10 +1,10 @@
 Linux Japanese Manual Draft 
 
-[JM Project](http://linuxjm.osdn.jp) に投稿するマニュアルの日本語版のドラフト
+[JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
 
-* 2020/04/18: util-linux-2.34 blkid(8) を追加。
+* 2020/04/18: util-linux-2.34 blkid(8), blkzone(8) を追加。
 * 2020/04/16: util-linux-2.34 addpart(8), blkdiscard(8) を追加。
 * 2020/04/15: util-linux-2.34 unshare(1), utmpdump(1), uuidgen(1), uuidparse(1) を追加。
 * 2020/04/14: util-linux-2.34 su(1), taskset(1) を追加。
@@ -180,6 +180,7 @@ Linux Japanese Manual Draft
 [agetty(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/agetty.8.html)
 [blkdiscard(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/blkdiscard.8.html)
 [blkid(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/blkid.8.html)
+[blkzone(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/blkzone.8.html)
 [blockdev(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/blockdev.8.html)
 [cfdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/cfdisk.8.html)
 [ctrlaltdel(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/ctrlaltdel.8.html)
