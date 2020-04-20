@@ -3,7 +3,7 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
-
+* 2020/04/21: util-linux-2.34 findmnt(8) を追加。
 * 2020/04/19: util-linux-2.34 findfs(8) を追加。
 * 2020/04/18: util-linux-2.34 blkid(8), blkzone(8), chcpu(8), chmem(8), delpart(8) を追加。
 * 2020/04/16: util-linux-2.34 addpart(8), blkdiscard(8) を追加。
@@ -191,6 +191,7 @@ Linux Japanese Manual Draft
 [fdformat(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdformat.8.html)
 [fdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fdisk.8.html)
 [findfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/findfs.8.html)
+[findmnt(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/findmnt.8.html)
 [fsck.minix(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/fsck.minix.8.html)
 [hwclock(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/hwclock.8.html)
 [isosize(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/isosize.8.html)
