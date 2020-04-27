@@ -3,6 +3,7 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
+* 2020/04/27: util-linux-2.34 mkfs.cramfs(8) を追加。
 * 2020/04/26: util-linux-2.34 lslocks(8), lsns(8) を追加。
 * 2020/04/25: util-linux-2.34 lsblk(8) を追加。
 * 2020/04/23: util-linux-2.34 ldattach(8) を追加。
@@ -209,6 +210,7 @@ Linux Japanese Manual Draft
 [lslocks(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/lslocks.8.html)
 [lsns(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/lsns.8.html)
 [mkfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkfs.8.html)
+[mkfs.cramfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkfs.cramfs.8.html)
 [mkfs.bfs(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkfs.bfs.8.html)
 [mkfs.minix(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkfs.minix.8.html)
 [mkswap(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkswap.8.html)
