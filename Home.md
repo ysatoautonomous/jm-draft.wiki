@@ -3,7 +3,7 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
-* 2020/04/27: util-linux-2.34 mkfs.cramfs(8), nologin(8) を追加。
+* 2020/04/27: util-linux-2.34 mkfs.cramfs(8), nologin(8), partx(8) を追加。
 * 2020/04/26: util-linux-2.34 lslocks(8), lsns(8) を追加。
 * 2020/04/25: util-linux-2.34 lsblk(8) を追加。
 * 2020/04/23: util-linux-2.34 ldattach(8) を追加。
@@ -216,6 +216,7 @@ Linux Japanese Manual Draft
 [mkswap(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mkswap.8.html)
 [mount(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/mount.8.html)
 [nologin(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/nologin.8.html)
+[partx(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/partx.8.html)
 [pivot_root(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/pivot_root.8.html)
 [raw(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/raw.8.html)
 [sfdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/sfdisk.8.html)
