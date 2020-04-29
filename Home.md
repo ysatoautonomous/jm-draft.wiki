@@ -3,6 +3,7 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
+* 2020/04/30: util-linux-2.34 setarch(8) を追加。
 * 2020/04/29: util-linux-2.34 resizepart(8), rfkill(8), rtcwake(8) を追加。
 * 2020/04/28: util-linux-2.34 readprofile(8) を追加。
 * 2020/04/27: util-linux-2.34 mkfs.cramfs(8), nologin(8), partx(8) を追加。
@@ -225,6 +226,7 @@ Linux Japanese Manual Draft
 [resizepart(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/resizepart.8.html)
 [rfkill(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/rfkill.8.html)
 [rtcwake(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/rtcwake.8.html)
+[setarch(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/setarch.8.html)
 [sfdisk(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/sfdisk.8.html)
 [swapon(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/swapon.8.html)
 [tunelp(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/tunelp.8.html)
