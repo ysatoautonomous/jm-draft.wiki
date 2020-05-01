@@ -3,7 +3,7 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
-* 2020/05/02: util-linux-2.34 swaplabel(8), switch_root(8) を追加。
+* 2020/05/02: util-linux-2.34 swaplabel(8), switch_root(8), uuidd(8) を追加。
 * 2020/04/30: util-linux-2.34 setarch(8), sulogin(8) を追加。
 * 2020/04/29: util-linux-2.34 resizepart(8), rfkill(8), rtcwake(8) を追加。
 * 2020/04/28: util-linux-2.34 readprofile(8) を追加。
@@ -235,4 +235,5 @@ Linux Japanese Manual Draft
 [switch_root(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/switch_root.8.html)
 [tunelp(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/tunelp.8.html)
 [umount(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/umount.8.html)
+[uuidd(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/uuidd.8.html)
 [vipw(8)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man8/vipw.8.html)
