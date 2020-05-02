@@ -190,6 +190,7 @@ Linux Japanese Manual Draft
 [uuid_compare(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_compare.3.html)
 [uuid_copy(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_copy.3.html)
 [uuid_generate(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_generate.3.html)
+[uuid_is_null(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_is_null.3.html)
 
 [fstab(5)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man5/fstab.5.html)
 
