@@ -3,7 +3,7 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
-* 2020/05/03: util-linux-2.34 uuid_parse(3) を追加。
+* 2020/05/03: util-linux-2.34 uuid_parse(3), uuid_time(3) を追加。
 * 2020/05/02: util-linux-2.34 swaplabel(8), switch_root(8), uuidd(8), wdctl(8), wipefs(8), zramctl(8), libblkid(3), uuid(3), uuid_clear(3), uuid_compare(3), uuid_copy(3), uuid_generate(3), uuid_is_null(3) を追加。
 * 2020/04/30: util-linux-2.34 setarch(8), sulogin(8) を追加。
 * 2020/04/29: util-linux-2.34 resizepart(8), rfkill(8), rtcwake(8) を追加。
@@ -193,6 +193,7 @@ Linux Japanese Manual Draft
 [uuid_generate(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_generate.3.html)
 [uuid_is_null(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_is_null.3.html)
 [uuid_parse(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_parse.3.html)
+[uuid_time(3)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man3/uuid_time.3.html)
 
 [fstab(5)](https://ysatoautonomous.github.io/jm-draft/man2html/util-linux/util-linux-2.34/draft/man5/fstab.5.html)
 
