@@ -31,14 +31,6 @@ Linux Japanese Manual Draft
 * 2020/04/04: util-linux-2.34 tunelp(8), umount(8), vipw(8), choom(1) を追加。
 * 2020/04/03: util-linux-2.34 sfdisk(8), swapon(8) を追加。
 
-## man-db
-### man-db-2.9.0
-#### 対応ディストリビューション
-* Fedora 32
-
-#### マニュアルのリンク一覧
-[man(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/man.1.html)
-
 ## e2fsprogs
 ### e2fsprogs-1.42.1
 #### マニュアルのリンク一覧
@@ -74,6 +66,16 @@ Linux Japanese Manual Draft
 [lnstat(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/lnstat.8.html)
 [ss(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ss.8.html)
 [rtacct(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/rtacct.8.html)
+
+
+## man-db
+### man-db-2.9.0
+#### 対応ディストリビューション
+* Fedora 32
+
+#### マニュアルのリンク一覧
+[man(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/man.1.html)
+
 
 ## sysstat
 ### sysstat-11.7.3
