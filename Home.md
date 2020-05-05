@@ -3,6 +3,7 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
+* 2020/05/05: man-db-2.9.0 man(1) を追加。
 * 2020/05/03: util-linux-2.34 uuid_parse(3), uuid_time(3), uuid_unparse(3), adjtime_config(5), terminal-colors.d(5) を追加。
 * 2020/05/02: util-linux-2.34 swaplabel(8), switch_root(8), uuidd(8), wdctl(8), wipefs(8), zramctl(8), libblkid(3), uuid(3), uuid_clear(3), uuid_compare(3), uuid_copy(3), uuid_generate(3), uuid_is_null(3) を追加。
 * 2020/04/30: util-linux-2.34 setarch(8), sulogin(8) を追加。
@@ -29,6 +30,14 @@ Linux Japanese Manual Draft
 * 2020/04/05: util-linux-2.34 chrt(1), dmesg(1), eject(1), fallocate(1) を追加。
 * 2020/04/04: util-linux-2.34 tunelp(8), umount(8), vipw(8), choom(1) を追加。
 * 2020/04/03: util-linux-2.34 sfdisk(8), swapon(8) を追加。
+
+## man-db
+### man-db-2.9.0
+#### 対応ディストリビューション
+* Fedora 32
+
+#### マニュアルのリンク一覧
+[man(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/man.1.html)
 
 ## e2fsprogs
 ### e2fsprogs-1.42.1
