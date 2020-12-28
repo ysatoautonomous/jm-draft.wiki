@@ -3,6 +3,11 @@ Linux Japanese Manual Draft
 [JM Project](http://linuxjm.osdn.jp) に投稿するマニュアル (man ページ) の日本語版のドラフト
 
 ## 更新履歴
+* 2020/12/28: LDP_man-pages-5.07 getent(1) iconv(1) intro(1) を追加。
+* 2020/12/28: sysstat-12.3.1 cifsiostat(1) iostat(1) mpstat(1) pidstat(1) sadf(1) sar(1) tapestat(1) sysstat(5) sa1(8) sa2(8) sadc(8) を追加。
+* 2020/12/27: man-db-2.9.0 lexgrog(1) を追加。
+* 2020/07/02: man-db-2.9.0 manpath(5), accessdb(8), catman(8) を追加。
+* 2020/07/01: man-db-2.9.0 manpath(1), whatis(1), zsoelim(1) を追加。
 * 2020/05/12: man-db-2.9.0 apropos(1) を追加。
 * 2020/05/05: man-db-2.9.0 man(1) を追加。
 * 2020/05/03: util-linux-2.34 uuid_parse(3), uuid_time(3), uuid_unparse(3), adjtime_config(5), terminal-colors.d(5) を追加。
@@ -68,6 +73,15 @@ Linux Japanese Manual Draft
 [ss(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/ss.8.html)
 [rtacct(8)](https://ysatoautonomous.github.io/jm-draft/man2html/iproute2/iproute2-5.1.0/draft/man8/rtacct.8.html)
 
+### LDP_man-pages-5.07
+#### 対応ディストリビューション
+* Fedora 33
+
+#### マニュアルのリンク一覧
+[getent(1)](https://ysatoautonomous.github.io/jm-draft/man2html/LDP_man-pages/LDP_man-pages-5.07/draft/man1/getent.1.html)
+[iconv(1)](https://ysatoautonomous.github.io/jm-draft/man2html/LDP_man-pages/LDP_man-pages-5.07/draft/man1/iconv.1.html)
+[intro(1)](https://ysatoautonomous.github.io/jm-draft/man2html/LDP_man-pages/LDP_man-pages-5.07/draft/man1/intro.1.html)
+
 
 ## man-db
 ### man-db-2.9.0
@@ -76,8 +90,17 @@ Linux Japanese Manual Draft
 
 #### マニュアルのリンク一覧
 [apropos(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/apropos.1.html)
+[lexgrog(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/lexgrog.1.html)
 [man(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/man.1.html)
+[manpath(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/manpath.1.html)
+[whatis(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/whatis.1.html)
+[zsoelim(1)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man1/zsoelim.1.html)
 
+[manpath(5)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man5/manpath.5.html)
+
+[accessdb(8)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man8/accessdb.8.html)
+[catman(8)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man8/catman.8.html)
+[mandb(8)](https://ysatoautonomous.github.io/jm-draft/man2html/man-db/man-db-2.9.0/draft/man8/mandb.8.html)
 
 ## sysstat
 ### sysstat-11.7.3
@@ -131,6 +154,25 @@ Linux Japanese Manual Draft
 [sa1(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man8/sa1.8.html)
 [sa2(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man8/sa2.8.html)
 [sadc(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.2.0/draft/man8/sadc.8.html)
+
+### sysstat-12.3.1
+#### 対応ディストリビューション
+Fedora 32, Fedora 33
+
+#### マニュアルのリンク一覧
+[cifsiostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man1/cifsiostat.1.html)
+[iostat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man1/iostat.1.html)
+[mpstat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man1/mpstat.1.html)
+[pidstat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man1/pidstat.1.html)
+[sadf(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man1/sadf.1.html)
+[sar(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man1/sar.1.html)
+[tapestat(1)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man1/tapestat.1.html)
+
+[sysstat(5)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man5/sysstat.5.html)
+
+[sa1(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man8/sa1.8.html)
+[sa2(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man8/sa2.8.html)
+[sadc(8)](https://ysatoautonomous.github.io/jm-draft/man2html/sysstat/sysstat-12.3.1/draft/man8/sadc.8.html)
 
 ## util-linux
 ### util-linux-2.34
